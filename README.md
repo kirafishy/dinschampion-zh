@@ -1,10 +1,10 @@
 # 《Din's Champion》简体中文汉化补丁
 
-适用游戏版本：**1.005**（以游戏目录 `changes.txt` 顶部的版本号为准）。
+适用游戏版本：**1.006**（以游戏目录 `changes.txt` 顶部的版本号为准）。
 
 ## 下载
 
-从 [Releases](https://github.com/kirafishy/dinschampion-zh/releases/latest) 下载 `DinsChampion-zh-v1.005.zip`。解压后的内容和上面的 `DinsChampion_汉化补丁` 文件夹相同。
+从 [Releases](https://github.com/kirafishy/dinschampion-zh/releases/latest) 下载 `DinsChampion-zh-v1.006.zip`。解压后的内容和上面的 `DinsChampion_汉化补丁` 文件夹相同。
 
 不方便下压缩包时，直接使用上面的 `DinsChampion_汉化补丁` 文件夹即可，里面就是解压后的同一套文件。
 
@@ -36,6 +36,6 @@
 这是 DirectInput 8 代理，游戏启动时用它加载中文字体和词条。请把它加入白名单。补丁不修改游戏本体。
 
 **画面没有中文，或弹出「汉化不可用」。**
-先确认游戏版本仍是 1.005，并且补丁文件在游戏根目录，而不是套在子文件夹里。游戏更新后如果对不上，等待补丁更新；反复覆盖同一个 `dinput8.dll` 不能解决版本不匹配。
+先确认游戏版本仍是 1.006，并且补丁文件在游戏根目录，而不是套在子文件夹里。游戏更新后如果对不上，等待补丁更新；反复覆盖同一个 `dinput8.dll` 不能解决版本不匹配。
 
 字形渲染使用 [FreeType](https://freetype.org/)（FTL / GPL 双许可）。
